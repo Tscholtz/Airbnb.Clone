@@ -1,0 +1,520 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+  margin-top: 160px;
+}
+
+
+.home_section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  margin: 60px auto;
+  margin-top: 30px;
+  flex-wrap: nowrap; 
+  overflow-x: auto; 
+  padding: 0px 40px;
+  box-sizing: border-box;
+}
+.section_heading {
+  font-size: 26px;
+  font-weight: 600;
+  text-align: left;
+  color: #222;
+  width: 100%;
+  max-width: 1200px;
+  margin: 50px auto 25px auto; 
+  padding-left: 20px; 
+}
+
+.card {
+  flex: 0 0 220px; 
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+  cursor: pointer;
+}
+.home_cardsRow {
+  display: flex;
+  flex-direction: row; 
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: nowrap; 
+  gap: 25px; 
+  overflow-x: auto; 
+  padding-bottom: 10px;
+  scrollbar-width: thin;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card_info {
+  padding: 15px;
+  background-color: rgb(252, 61, 93);
+}
+
+.card_info h2 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.card_info h4 {
+  font-weight: 400;
+  font-size: 13px;
+  color: #ffffff;
+  font-weight: normal;
+}
+.card_info p {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+header, .header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #fff;
+  padding: 10px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.home_searchBar {
+  position: fixed;
+  top: 80px; 
+  left: 50%;
+  transform: translateX(-50%);
+  width: fit-content;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  
+}
+
+
+
+/*.sticky-top {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #fff; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}*/
+
+
+/*.home_searchBar,
+.searchbar-container,
+.searchbar-wrapper {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 auto !important;
+  display: flex;
+  justify-content: center;
+}*/
+
+
+
+/*.searchbar-wrapper {
+  position: relative;
+  top: 0;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin-top: 15px;
+  z-index: 900;
+}*/
+
+
+.searchbar-container {
+  background: none;
+  box-shadow: none;
+  padding: 0;
+  width: auto;
+}
+
+
+.experiences_section {
+  width: 100%;
+  padding: 40px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.experiences_heading {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  margin-left: 20px;
+  color: #222;
+  text-align: left;
+  width: 100%;
+  align-self: flex-start;
+}
+
+.experiences_row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.experience_card {
+  position: relative;
+  width: 48%;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience_card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.experience_card:hover {
+  transform: scale(1.03);
+}
+
+.experience_text {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  color: #fff;
+}
+
+.experience_text h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.experience_text button {
+  background-color: #fff;
+  color: #000;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.experience_text button:hover {
+  background-color: #ff385c;
+  color: #fff;
+}
+
+.gift_section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 85%;
+  margin: 60px auto;
+  gap: 40px;
+}
+
+.gift_text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.gift_heading {
+  font-size: 26px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.learn_more {
+  background-color: #000000;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.learn_more:hover {
+  background-color: #ff385c;
+}
+
+.gift_image {
+  width: 500px;
+  max-width: 50%;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+
+.hosting_section {
+  background-image: url("https://media.gettyimages.com/id/2027633752/video/woman-face-or-thinking-in-studio-for-choice-or-option-emoji-or-question-for-decision-mexican.jpg?s=640x640&k=20&c=cEK1j8dJsGNt2BFBGfK8HILFOjn9xDU6SheUpn6fIEw="); 
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  margin: 50px auto;
+  width: 90%;
+  height: 450px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.hosting_content {
+  color: white;
+  margin-left: 50px;
+  max-width: 320px;
+}
+
+.hosting_content h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.hosting_btn {
+  background-color: white;
+  color: #222;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hosting_btn:hover {
+  background-color: #f7f7f7;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .hosting_section {
+    height: 300px;
+  }
+
+  .hosting_content h2 {
+    font-size: 28px;
+  }
+
+  .hosting_content {
+    margin-left: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hosting_section {
+    height: 280px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hosting_content {
+    margin-left: 0;
+    background-color: rgba(0, 0, 0, 0.4); 
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .hosting_content h2 {
+    font-size: 24px;
+  }
+
+  .hosting_btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hosting_section {
+    height: 250px;
+  }
+
+  .hosting_content h2 {
+    font-size: 20px;
+  }
+}
+
+.getaways {
+  width: 90%;
+  margin: 60px auto;
+}
+
+.getaways_heading {
+  font-size: 24px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* Tabs row */
+.getaways_tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.getaways_tabs span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #717171;
+  position: relative;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.getaways_tabs span:hover {
+  color: #222;
+}
+
+/* Underline hover effect */
+.getaways_tabs span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  height: 2px;
+  width: 0%;
+  background-color: #222;
+  transition: width 0.3s ease;
+}
+
+.getaways_tabs span:hover::after{
+  width: 100%;
+}
+
+
+/* Destination grid */
+.getaways_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.getaways_grid h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+}
+
+.getaways_grid p {
+  font-size: 13px;
+  color: #717171;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .getaways_tabs {
+    gap: 15px;
+  }
+  .getaways_grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .getaways_grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* FOOTER */
+.footer {
+  background-color: #f7f7f7;
+  border-top: 1px solid #ddd;
+  padding: 40px 80px;
+  color: #222;
+  font-size: 14px;
+}
+
+.footer_container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.footer_column h5 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.footer_column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer_column ul li {
+  margin-bottom: 10px;
+  color: #555;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer_column ul li:hover {
+  color: #ff385c;
+}
+
+.footer_bottom {
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+  text-align: left;
+  color: #777;
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer_container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .footer_container {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    padding: 30px 20px;
+  }
+}
+
+

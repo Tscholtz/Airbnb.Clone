@@ -1,0 +1,108 @@
+/*.searchBarWrapper {
+  position: fixed;
+  top: 80px;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}*/
+
+.searchBar {
+  width: 800px;
+  border-radius: 50px;
+  padding: 10px 20px;
+  background-color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.page-content {
+  margin-top: 160px; 
+}
+
+
+
+.searchOption {
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px;
+  border-right: 1px solid #ddd;
+}
+
+.searchOption:last-child {
+  border-right: none;
+}
+
+.searchLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+}
+
+.searchSubText {
+  font-size: 14px;
+  color: #717171;
+}
+
+.searchSelect {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #717171;
+  font-size: 14px;
+}
+
+.searchButton {
+  background-color: #ff385c;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  height: 45px;
+  width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+.searchButton:hover {
+  background-color: #e03153;
+}
+.searchSelect select {
+  appearance: none;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  font-size: 0.9rem;
+  color: #333;
+  cursor: pointer;
+  width: 100%;
+}
+
+.searchSelect {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  border-radius: 30px;
+  padding: 8px 16px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.searchSelect:hover {
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+
+

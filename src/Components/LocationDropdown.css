@@ -1,0 +1,17 @@
+
+.locationDropdown {
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  font-size: 0.9rem;
+  color: #333;
+  outline: none;
+  background-color: #fff;
+  transition: box-shadow 0.2s ease;
+}
+
+.locationDropdown:hover,
+.locationDropdown:focus {
+  box-shadow: 0 0 0 2px rgba(255, 56, 92, 0.3);
+  border-color: #ff385c;
+}

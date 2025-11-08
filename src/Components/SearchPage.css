@@ -1,0 +1,68 @@
+.searchPage {
+  padding: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.searchPage_info {
+  padding: 20px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.searchPage_info > p {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+.searchPage_info > h1 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.searchPage_info button {
+  border-radius: 30px;
+  text-transform: none;
+  margin: 5px;
+  font-size: 14px;
+  color: #333;
+  border-color: #ddd;
+}
+
+.searchPage_filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Optional hover effect for better UX */
+.searchPage_info button:hover {
+  border-color: #ff385c;
+  color: #ff385c;
+  background-color: rgba(255, 56, 92, 0.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .searchPage {
+    padding: 10px;
+  }
+
+  .searchPage_info {
+    padding: 10px 0;
+  }
+
+  .searchPage_info h1 {
+    font-size: 20px;
+  }
+
+  .searchPage_filters {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .searchPage_info button {
+    width: 100%;
+  }
+}
