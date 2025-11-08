@@ -36,14 +36,14 @@
   gap: 10px;
 }
 
-/* Optional hover effect for better UX */
+
 .searchPage_info button:hover {
   border-color: #ff385c;
   color: #ff385c;
   background-color: rgba(255, 56, 92, 0.05);
 }
 
-/* Responsive adjustments */
+
 @media (max-width: 768px) {
   .searchPage {
     padding: 10px;

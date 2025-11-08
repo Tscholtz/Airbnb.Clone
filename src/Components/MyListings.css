@@ -5,7 +5,7 @@
   padding: 0 20px;
 }
 
-/* Headings */
+
 .listings-container h2 {
   font-size: 26px;
   margin-bottom: 10px;
@@ -18,12 +18,12 @@
   text-align: center;
 }
 
-/* Top action buttons */
+
 .listings-actions-top {
   display: flex;
-  justify-content: flex-start; /* aligns to left */
+  justify-content: flex-start; 
   gap: 15px;
-  margin: 15px 0 40px; /* tighter top spacing */
+  margin: 15px 0 40px; 
 }
 
 
@@ -41,7 +41,7 @@
   background-color: #e03153;
 }
 
-/* Listing Card (horizontal layout) */
+
 .listing-card {
   display: flex;
   align-items: flex-start;
@@ -59,7 +59,7 @@
   transform: translateY(-3px);
 }
 
-/* Left section with image + buttons */
+
 .listing-left {
   display: flex;
   flex-direction: column;
@@ -99,7 +99,7 @@
   background-color: #dc3545;
 }
 
-/* Right section with details */
+
 .listing-right {
   flex: 1;
 }
