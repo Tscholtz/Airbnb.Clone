@@ -1,7 +1,6 @@
 import React from "react";
 import "./Header.css";
 import LanguageIcon from "@mui/icons-material/Language";
-import AccountCircleIcon from "@mui/icons-material/AccountCircle";
 import ProfileMenu from "../ProfileMenu";
 import { useNavigate } from "react-router-dom";
 

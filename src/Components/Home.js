@@ -9,7 +9,7 @@ import { listListing } from "../Action/ListingAction";
 const Home = () => {
   const dispatch = useDispatch();
   const listingList = useSelector((state) => state.listingList);
-  const { loading, error, listings } = listingList;
+  const { loading, error } = listingList;
 
   useEffect(() => {
     dispatch(listListing());
